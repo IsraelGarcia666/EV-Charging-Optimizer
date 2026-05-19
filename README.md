@@ -43,8 +43,19 @@ The app compares this partial-solar scenario against charging later at night. Ni
 
 The model asks:
 
-````text
+```text
 Is charging now with partial solar production cheaper than charging later at night with full grid usage?
+```
+
+## Sustainability perspective
+
+This project also connects to sustainable software and green software principles. The app supports better energy-use decisions by helping users compare EV charging now against charging later at night.
+
+The strongest connection is with energy efficiency, carbon awareness, and measurement. Instead of treating electricity as a fixed cost, the app shows how charging decisions depend on time, solar production, grid usage, and electricity price. This supports the idea of shifting energy use to more suitable moments, especially when solar production is available or when grid electricity is cheaper.
+
+The project also supports measurement by calculating grid usage, charging cost, solar savings, and night charging comparison. These values make energy use more visible and easier to understand.
+
+In its current version, the app does not calculate carbon emissions directly. However, future development could include carbon intensity data, hourly electricity prices, and solar forecasts to make the recommendation more carbon-aware.
 
 ## Main features
 
@@ -91,7 +102,13 @@ Install the required packages:
 
 ```bash
 pip install -r requirements.txt
-````
+```
+
+Run the app:
+
+```bash
+python -m streamlit run app.py
+```
 
 ## Current limitations
 
@@ -151,3 +168,7 @@ AI assistance was used for:
 - helping structure the README and project explanation
 
 The calculations, project direction, testing decisions, and final submitted work were reviewed and adapted by me. The app was built as an individual course project with teacher approval.
+
+```
+
+```

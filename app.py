@@ -1,7 +1,7 @@
 import streamlit as st
-import base64
-import pandas as pd
-import matplotlib.pyplot as plt
+import base64 #For converting local image to base64 so it can be used as background in CSS
+import pandas as pd #For creating tables/dataframes for charts
+import matplotlib.pyplot as plt #For creating custom chart.
 
 # NOTE TO SELF:
 # streamlit = builds the app interface

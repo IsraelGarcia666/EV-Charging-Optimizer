@@ -172,3 +172,12 @@ The calculations, project direction, testing decisions, and final submitted work
 ```
 
 ```
+
+## Copyright and Licensing
+
+Copyright © 2026 Israel Garcia Real. All rights reserved.
+
+This repository remains publicly accessible for portfolio and educational
+purposes. See [COPYRIGHT.md](COPYRIGHT.md) for further details.
+
+Third-party software retains its respective licenses.
